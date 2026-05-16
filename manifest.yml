@@ -1,0 +1,23 @@
+modules:
+  macro:
+    - key: data-dictionary-hello-world
+      resource: main
+      resolver:
+        function: resolver
+      title: data-dictionary
+      description: Inserts Hello world!
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: static/hello-world/build
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64
+  id: 
+  compatibility:
+    confluence:
+      required: true
