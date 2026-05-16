@@ -24,3 +24,6 @@ app:
   compatibility:
     confluence:
       required: true
+permissions:
+  scopes:
+    - storage:app
