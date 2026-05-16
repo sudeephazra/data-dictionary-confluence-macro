@@ -6,12 +6,15 @@ modules:
         function: resolver
       title: data-dictionary
       description: Inserts Hello world!
+      icon: resource:images;data-dictionary.png
   function:
     - key: resolver
       handler: index.handler
 resources:
   - key: main
     path: static/hello-world/build
+  - key: images
+    path: static/images
 app:
   runtime:
     name: nodejs24.x
