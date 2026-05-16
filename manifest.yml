@@ -1,11 +1,11 @@
 modules:
   macro:
-    - key: data-dictionary-hello-world
+    - key: data-dictionary
       resource: main
       resolver:
         function: resolver
       title: data-dictionary
-      description: Inserts Hello world!
+      description: Creates a data dictionary table
       icon: resource:images;data-dictionary.png
   function:
     - key: resolver
