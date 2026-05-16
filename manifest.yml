@@ -12,7 +12,7 @@ modules:
       handler: index.handler
 resources:
   - key: main
-    path: static/hello-world/build
+    path: static/data-dictionary/build
   - key: images
     path: static/images
 app:
