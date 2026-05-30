@@ -36,6 +36,16 @@ forge deploy
 forge install
 ```
 
+- Development & Testing
+```
+# Terminal 1 — watch and rebuild your UI
+cd static/hello-world   # your frontend dir
+npm run build -- --watch
+
+# Terminal 2 — tunnel and sync to Forge runtime
+forge tunnel
+```
+
 ### Notes
 - Use the `forge deploy` command when you want to persist code changes.
 - Use the `forge install` command when you want to install the app on a new site.
